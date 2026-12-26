@@ -1,7 +1,7 @@
 {
  "name": "Shot Saver",
  "short_name": "Shot Saver",
- "description": "A photo editor that runs on your phone",
+ "description": "A photo editor that runs on your phone or computer",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -9,6 +9,44 @@
  "orientation": "any",
  "background_color": "#363636",
  "theme_color": "#363636",
+ "categories": [
+  "photo"
+ ],
+ "file_handlers": [
+  {
+   "action": "./",
+   "accept": {
+    "image/jpeg": [
+     ".jpg",
+     ".jpeg"
+    ],
+    "image/png": [
+     ".png"
+    ],
+    "image/webp": [
+     ".webp"
+    ],
+    "image/x-raw": [
+     ".dng",
+     ".cr2",
+     ".cr3",
+     ".nef",
+     ".arw",
+     ".raf",
+     ".orf",
+     ".rw2",
+     ".pef",
+     ".srw"
+    ],
+    "application/x-shots": [
+     ".shots"
+    ]
+   }
+  }
+ ],
+ "launch_handler": {
+  "client_mode": "focus-existing"
+ },
  "icons": [
   {
    "src": "icons/icon-192.png",

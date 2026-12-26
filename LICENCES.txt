@@ -7,6 +7,8 @@ That file also holds Little CMS, copyright Marti Maria Saguer, MIT licence, http
 BlazeFace finds faces. By Google, from MediaPipe. Apache License 2.0. Converted to half precision for this app.
 U2-Net-p finds the main subject. By Xuebin Qin and others. Apache License 2.0. Converted to half precision for this app.
 
+The lens measurements in lenses.json come from the Lensfun database, by the Lensfun contributors, https://lensfun.github.io. Creative Commons Attribution-ShareAlike 3.0, https://creativecommons.org/licenses/by-sa/3.0/. Changed for this app: only the values it uses are kept, in one smaller file, which stays under the same licence.
+
 Barlow Semi Condensed is the typeface. Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1.
 
 ----- MIT licence -----
